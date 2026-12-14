@@ -1,0 +1,9 @@
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+pyarrow==26.0.1
+shap==0.54.1
+matplotlib>=3.10,<4
+ipython>=9,<10
+threadpoolctl>=3.6,<4
+jupyter>=1.0
