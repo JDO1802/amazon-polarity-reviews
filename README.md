@@ -77,3 +77,9 @@ The proposed next step is a limited pilot with the same 50-review inspection bud
 
 
 Course brief: [ISOM 835 final project](https://isom-835.vercel.app/project/).
+
+
+## AI assistance
+
+ChatGPT assisted with notebook organization, code preparation and checking, and interpretation of the evaluation. See the disclosure in the notebook.
+
