@@ -70,8 +70,6 @@ Tools: Python, pandas, NumPy, scikit-learn, TF-IDF, logistic regression, Randomi
 - [SHAP ambiguous review](visualizations/shap_ambiguous.png)
 - [Errors by review length](visualizations/errors_by_length.png)
 
-## Decision and limitations
 
-The proposed next step is a limited pilot with the same 50-review inspection budget, using recent timestamped reviews that include neutral feedback. The dataset does not measure actual financial outcomes, and benchmark probabilities may not be well calibrated for a live inbox with a different negative rate. Sarcasm, mixed sentiment, near duplicates, and missing dates and customer identifiers are important limitations. The customer-experience manager should monitor precision at 50, missed complaints, review-length error rates, and follow-up costs before expanding the pilot.
 
 Course brief: [ISOM 835 final project](https://isom-835.vercel.app/project/).
